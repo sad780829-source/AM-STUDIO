@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AM Studio</string>
+    <string name="brand_wordmark">AM STUDIO</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+    <string name="demo_wallet_disclaimer">Demo simulation only. No real payments, payouts, or financial transactions are processed.</string>
+    <string name="firebase_ready_notice">Supabase Auth, PostgreSQL Row Level Security, Realtime WebSockets, and Storage are integrated via BuildConfig environment secrets.</string>
+</resources>

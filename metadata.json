@@ -1,0 +1,6 @@
+{
+  "name": "AM Studio",
+  "description": "A monochrome social media platform for short vertical videos, stories, messaging, calls, music, editing templates, and creator tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
